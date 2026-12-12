@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Bangaram! 💙</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main class="website">
+
+    <!-- WELCOME PAGE -->
+    <section class="screen active" id="welcome">
+
+      <div class="main-emoji">🧸</div>
+
+      <p class="small-heading">A little surprise for you</p>
+
+      <h1>Hey, My Bujji Bangaram! 💙</h1>
+
+      <p class="description">
+        I have something special planned just for you.
+        Are you ready for your little birthday surprise?
+      </p>
+
+      <div class="button-group">
+        <button class="primary-btn" id="yesBtn">
+          Yes, I'm ready! 💙
+        </button>
+      </div>
+
+      <audio id="birthdaySong" src="music/happy-birthday.mp3" preload="auto"></audio>
+
+    </section>
+
+
+    <!-- BIRTHDAY PAGE -->
+    <section class="screen" id="birthday">
+
+      <p class="small-heading">Today is all about you</p>
+
+      <h1>
+        Happy Birthday,<br>
+        My Bujji Bangaram! 💙
+      </h1>
+
+      <div class="main-emoji birthday-emoji">🎂</div>
+
+      <p class="description">
+        It's your special day, my love!
+        I hope your day is filled with smiles, laughter,
+        happiness and lots of love.
+      </p>
+
+      <button class="primary-btn next-btn" data-next="cake">
+        Let's celebrate! 🎉
+      </button>
+
+    </section>
+
+
+    <!-- BIRTHDAY WISH PAGE -->
+    <section class="screen" id="cake">
+
+      <p class="small-heading">Make a little wish</p>
+
+      <h1>A Birthday Wish For You 💙</h1>
+
+      <div class="main-emoji birthday-emoji">🎂</div>
+
+      <div class="paper-card">
+
+        <p>
+          May your life always be filled with happiness,
+          good health, success and beautiful memories.
+        </p>
+
+        <p>
+          Keep smiling, keep growing and never stop
+          chasing your dreams.
+        </p>
+
+        <p class="highlight-text">
+          You deserve all the beautiful things in this world! ❤️
+        </p>
+
+      </div>
+
+      <button class="primary-btn next-btn" data-next="gifts">
+        A few words for you 💌
+      </button>
+
+    </section>
+
+
+    <!-- THREE WISHES PAGE -->
+    <section class="screen" id="gifts">
+
+      <p class="small-heading">
+        Little reminders for my favourite person
+      </p>
+
+      <h1>Three Things I Wish For You 💙</h1>
+
+      <div class="message-card">
+
+        <h3>Always Keep Smiling! ❤️</h3>
+
+        <p>
+          I hope you always find reasons to smile,
+          even on the toughest days.
+        </p>
+
+      </div>
+
+      <div class="message-card">
+
+        <h3>I Wish You Endless Happiness and Success! 💌</h3>
+
+        <p>
+          May all your dreams come true and may life bring
+          you everything your heart wishes for!
+        </p>
+
+      </div>
+
+      <div class="message-card">
+
+        <h3>Never Stop Being You! 💙</h3>
+
+        <p>
+          Stay the same caring, loving and wonderful person
+          you are. I am always cheering for you.
+        </p>
+
+      </div>
+
+      <button class="primary-btn next-btn" data-next="memories">
+        Our little memories 📸
+      </button>
+
+    </section>
+
+
+    <!-- MEMORIES PAGE -->
+    <section class="screen" id="memories">
+
+      <p class="small-heading">Moments that mean so much</p>
+
+      <h1>Our Little Memories 💙</h1>
+
+      <p class="description">
+        Every moment with you becomes a memory
+        I want to keep forever.
+      </p>
+
+      <div class="photo-grid">
+
+        <div class="photo-placeholder">
+          <img src="photos/photo1.jpg" alt="Our First Temple Date ❤️">
+          <p>Our First Temple Date ❤️</p>
+        </div>
+
+        <div class="photo-placeholder">
+          <img src="photos/photo2.jpg" alt="Our Movie Date 🎬">
+          <p>Our Movie Date 🎬</p>
+        </div>
+
+        <div class="photo-placeholder">
+          <img src="photos/photo3.jpg" alt="Us, Always ❤️">
+          <p>Us, Always ❤️</p>
+        </div>
+
+      </div>
+
+      <p class="photo-note">
+        Every picture holds a little piece of us. ❤️
+      </p>
+
+      <button class="primary-btn next-btn" data-next="letter">
+        One last thing... 💌
+      </button>
+
+    </section>
+
+
+    <!-- LETTER PAGE -->
+    <section class="screen" id="letter">
+
+      <p class="small-heading">Something from my heart</p>
+
+      <h1>My Letter to You 💙</h1>
+
+      <div class="hug-emoji" id="heartHug">🫂❤️</div>
+
+      <button class="primary-btn" id="openLetter">
+        Open My Letter 💌
+      </button>
+
+      <div class="letter-paper" id="letterContent" hidden>
+
+        <h3>My Dearest Bujji Bangaram,</h3>
+
+        <p>Happy Birthday, my love! ❤️</p>
+
+        <p>
+          This is our first birthday together, and I wanted
+          to make it a little extra special for you.
+        </p>
+
+        <p>
+          You are someone who makes my world a little more
+          beautiful. You always stand by me, care for me,
+          and think about me in even the smallest moments.
+          Thank you for all the endless love and care you
+          show me.
+        </p>
+
+        <p>
+          I feel so lucky to have you in my life.
+          And guess what? You're equally lucky to have me! 😁❤️
+        </p>
+
+        <p>
+          I know you'll always be there for me, and I promise
+          to stand by you too. I love you sooo sooo much! 🫂❤️😘
+        </p>
+
+        <p>
+          I hope this year brings you endless happiness,
+          success, and everything your heart wishes for.
+        </p>
+
+        <p>
+          With all my love,<br>
+          <strong>Your Bangaram ❤️</strong>
+        </p>
+
+        <p class="ending-line">
+          Inka chaala birthdays manam kalisi celebrate
+          cheskovali, Bangaram! ❤️
+        </p>
+
+      </div>
+
+      <button class="primary-btn next-btn"
+              id="letterNextBtn"
+              data-next="ending"
+              hidden>
+        A Little Birthday Wish! 💙
+      </button>
+
+    </section>
+
+
+    <!-- FINAL GIF PAGE -->
+    <section class="screen" id="ending">
+
+      <p class="small-heading">
+        A little something to end your surprise
+      </p>
+
+      <h1>Once More, Happy Returns of the Day! ❤️</h1>
+
+      <img
+        src="photos/birthday-celebration.gif"
+        alt="Happy Birthday celebration"
+        class="birthday-gif"
+      >
+
+      <p class="description">
+        I hope this little surprise made you smile! ❤️
+      </p>
+
+      <button class="primary-btn" id="restartBtn">
+        Start Again 💙
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
